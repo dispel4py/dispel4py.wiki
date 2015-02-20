@@ -7,9 +7,6 @@ Dispel4py has been tested with Python versions 2.6.6, 2.7.2, 2.7.5.
 Dependencies are:
 * [networkx](https://networkx.github.io/)
 
-If running the examples:
-* [numpy](http://www.numpy.org/)
-
 ## Package installation
 
 The easiest way to install dispel4py is via pip (https://pypi.python.org/pypi/pip):
