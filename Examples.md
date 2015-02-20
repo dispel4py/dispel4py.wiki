@@ -5,16 +5,16 @@
 Run the following command:
 
 ```
-python -m dispel4py.new.processor -t simple dispel4py.examples.graph_testing.pipeline_test -i 2
+dispel4py simple dispel4py.examples.graph_testing.pipeline_test -i 2
 ```
 
 The output should look something like this:
 
 ``` 
-Processing 2 iteration(s)
-Starting simple processing.
-Inputs: {'TestProducer0': [{}, {}]}
-Results: {('TestOneInOneOut5', 'output'): [1, 2]}
+Processing 2 iterations.
+Inputs: {'TestProducer0': 2}
+SimplePE: Processed 1 iteration.
+Outputs: {'TestOneInOneOut5': {'output': [1, 2]}}
 ```
 
 The above example runs a simple pipeline with 5 connected processing elements and one producer. The number of iterations `-i` determines how many iterations the producer executes.
@@ -86,7 +86,6 @@ and it should produce output similar to this (since the filter is random you mig
 
 ```
 Processing 10 iteration(s)
-Starting simple processing.
-Inputs: {'RandomWordProducer0': [{}, {}, {}, {}, {}, {}, {}, {}, {}, {}]}
+Inputs: {'RandomWordProducer0': 10}
 Results: {('RandomFilter1', 'output'): ['consectetur', 'amet', 'ipsum', 'elit', 'dolor']}
 ```
