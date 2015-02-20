@@ -7,13 +7,18 @@ Dispel4py has been tested with Python versions 2.6.6, 2.7.2, 2.7.5.
 Dependencies are:
 * [networkx](https://networkx.github.io/)
 
+If running the examples:
+* [numpy](http://www.numpy.org/)
+
 ## Package installation
 
 The easiest way to install dispel4py is via pip (https://pypi.python.org/pypi/pip):
 
 ```
-sudo pip install git+git://github.com/dispel4py/dispel4py.git@master
+pip install git+git://github.com/dispel4py/dispel4py.git@master
 ```
+
+We recommend using anaconda or virtualenv for the installation.
 
 Alternatively clone the repository and add it to your python path:
 
@@ -26,12 +31,12 @@ sys.path.append('/path/to/dispel4py')
 
 To test the installation run the following graph:
 ```
-python -m dispel4py.new.processor -t simple dispel4py.examples.graph_testing.pipeline_test -i 5
+dispel4py simple dispel4py.examples.graph_testing.pipeline_test -i 5
 ```
 The output should look something like this:
 ```
-Processing 5 iteration(s)
-Starting simple processing.
-Inputs: {'TestProducer0': [{}, {}, {}, {}, {}]}
-Results: {('TestOneInOneOut5', 'output'): [1, 2, 3, 4, 5]}
+Processing 5 iterations.
+Inputs: {'TestProducer0': 5}
+SimplePE: Processed 1 iteration.
+Outputs: {'TestOneInOneOut5': {'output': [1, 2, 3, 4, 5]}}
 ```
