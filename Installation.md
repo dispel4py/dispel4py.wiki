@@ -9,13 +9,19 @@ Dependencies are:
 
 ## Package installation
 
-The easiest way to install dispel4py is via pip (https://pypi.python.org/pypi/pip):
+The easiest way to install dispel4py is with setuptools using the Python Package Index (PyPI): 
 
+```
+pip install dispel4py
+```
+
+The releases are available at https://pypi.python.org/pypi/dispel4py.
+We recommend using anaconda or virtualenv for the installation.
+
+Or install the latest source from github (requires a git client):
 ```
 pip install git+git://github.com/dispel4py/dispel4py.git@master
 ```
-
-We recommend using anaconda or virtualenv for the installation.
 
 Alternatively clone the repository and add it to your python path:
 
