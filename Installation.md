@@ -9,7 +9,7 @@ Dependencies are:
 
 ## Package installation
 
-The easiest way to install dispel4py is with setuptools using the Python Package Index (PyPI): 
+The easiest way to install dispel4py is using the setuptools and the Python Package Index (PyPI): 
 
 ```
 pip install dispel4py
