@@ -14,4 +14,4 @@ Resources for dispel4py development.
 
 * [Releases](Releases)
 * [Testing](Testing)
-* [Contributions](How to contribute)
+* [How to contribute](Contributions)
