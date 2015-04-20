@@ -8,6 +8,8 @@ This wiki is a collection of useful information, examples and other documentatio
 
 * [A collection of examples](Examples)
 
-### Source code contributions
+### Development
 
-* [Contributions](Contributions)
+* [Releases](Releases)
+* [Testing](Testing)
+* [Contributions](How to contribute)
