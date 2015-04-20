@@ -10,6 +10,8 @@ This wiki is a collection of useful information, examples and other documentatio
 
 ### Development
 
+Resources for dispel4py development. 
+
 * [Releases](Releases)
 * [Testing](Testing)
 * [Contributions](How to contribute)
