@@ -38,7 +38,7 @@ class RandomWordProducer(GenericPE):
         return outputs
 ```        
 
-Another PE filters the input blocks and decides randomly whether to output a block or not.
+Another PE filters the input blocks and decides randomly whether to write a data item to the output stream or not.
 
 ```
 from dispel4py.core import GenericPE, TYPE
@@ -61,7 +61,7 @@ class RandomFilter(GenericPE):
         
     def _process(self, inputs):
         if random.choice([True, False]):
-            return { 'output' : inputs['input'] }
+            return {'output': inputs['input']}
 ```
 
 Now create a graph that connects the random word producer to the random filter. 
