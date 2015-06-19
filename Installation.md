@@ -23,11 +23,12 @@ Or install the latest source from github (requires a git client):
 pip install git+git://github.com/dispel4py/dispel4py.git@master
 ```
 
-Alternatively clone the repository and add it to your python path:
+Alternatively clone the repository and install it to your local environment:
 
 ```
 git clone https://github.com/dispel4py/dispel4py.git dispel4py
-sys.path.append('/path/to/dispel4py')
+cd dispel4py
+python setup.py install
 ```
 
 ## Testing
