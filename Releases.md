@@ -2,6 +2,21 @@ Releases of dispel4py are available from the Python Package Index at https://pyp
 
 ## Release history
 
+### 1.2
+
+* Compatible with Python 3
+* Dockerfile for automated build repository on Docker Hub
+
+### 1.1
+
+* Core package
+  - added producer PE base class
+* Mappings:
+  - prototype of Spark mapping
+* Test suite:
+  - more tests for simple mapping
+* Python syntax and style checking in continuous integration
+
 ### 1.0
 
 Initial release. https://pypi.python.org/pypi/dispel4py/1.0 (3 March 2015)
