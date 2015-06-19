@@ -26,7 +26,7 @@ pip install git+git://github.com/dispel4py/dispel4py.git@master
 Alternatively clone the repository and install it to your local environment:
 
 ```
-git clone https://github.com/dispel4py/dispel4py.git dispel4py
+git clone https://github.com/dispel4py/dispel4py.git
 cd dispel4py
 python setup.py install
 ```
