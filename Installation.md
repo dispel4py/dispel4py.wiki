@@ -1,6 +1,6 @@
 # How to install Dispel4Py
 
-Dispel4py has been tested with Python versions 2.6.6, 2.7.2, 2.7.5.
+Dispel4py has been tested with Python 2.6.6, 2.7.2, 2.7.5, 2.7.6 and Python 3.4.3.
 
 ## Dependencies
 
