@@ -3,6 +3,7 @@ Releases of dispel4py are available from the Python Package Index at https://pyp
 ## Release history
 
 ### 1.2
+Release: https://pypi.python.org/pypi/dispel4py/1.2
 
 * Compatible with Python 3
 * Dockerfile for automated build repository on Docker Hub
